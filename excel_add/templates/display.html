@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Excel</title>
+  </head>
+  <body>
+    <h2>Excel:</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          {% for i in data.0.keys %}
+          <th>{{ i }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for j in data %}
+        <tr>
+          {% for k in j.values %}
+          <td>{{ k }}</td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </body>
+</html>
